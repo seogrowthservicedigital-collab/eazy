@@ -111,7 +111,7 @@ export default function HomePage() {
           <div className="pt-1 flex flex-wrap gap-3">
             <Link
               href="/deposit"
-              className="inline-flex items-center gap-2 bg-[#FF7A00] hover:bg-orange-500 text-white font-black text-sm px-6 py-3 rounded-full shadow-lg transition transform hover:scale-105"
+              className="inline-flex items-center gap-2 bg-[#C2410C] hover:bg-orange-700 text-white font-black text-sm px-6 py-3 rounded-full shadow-lg transition transform hover:scale-105"
             >
               GET {formatPrice(30)} BONUS
             </Link>
@@ -174,7 +174,7 @@ export default function HomePage() {
                         e.preventDefault();
                         window.location.href = `/deposit?ref=${user?.referralCode || 'EAZY2026'}&game=${game.slug}`;
                       }}
-                      className="bg-emerald-500 hover:bg-emerald-400 text-white font-black px-2 py-0.5 rounded-full text-[10px] cursor-pointer"
+                      className="bg-emerald-700 hover:bg-emerald-600 text-white font-black px-2 py-0.5 rounded-full text-[10px] cursor-pointer"
                     >
                       Download
                     </span>
@@ -240,7 +240,7 @@ export default function HomePage() {
                 </tr>
               ))}
               {currentUserRank && (
-                <tr className="bg-[#3C8AED]/30 font-bold">
+                <tr className="bg-[#1B4266] font-bold">
                   <td className="py-2.5 px-2 text-[#FFD400]">#{currentUserRank.rank}</td>
                   <td className="py-2.5 px-2">{currentUserRank.username} (You)</td>
                   <td className="py-2.5 px-2">Lvl {currentUserRank.level}</td>

@@ -1,0 +1,14 @@
+# EazyEarning (eazyearning.com)
+
+> Skill-based online gaming information and competition platform for India & Worldwide.
+
+## Core Pages
+- [Home](https://eazyearning.com/)
+- [All YONO Games](https://eazyearning.com/yono-games)
+- [YONO Rummy](https://eazyearning.com/yono-rummy)
+- [YONO Games Download](https://eazyearning.com/yono-games-download)
+- [YONO VIP Games](https://eazyearning.com/yono-vip-games)
+- [YONO Rummy App](https://eazyearning.com/yono-rummy-app)
+- [YONO Rummy Store](https://eazyearning.com/yono-rummy-store)
+- [YONO India](https://eazyearning.com/yono-india)
+- [XML Sitemap](https://eazyearning.com/sitemap.xml)
