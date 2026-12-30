@@ -7,6 +7,12 @@ const BASE_URL = 'https://eazyearning.com';
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     '',
+    '/yono-games',
+    '/yono-games-download',
+    '/yono-vip-games',
+    '/yono-rummy-store',
+    '/yono-rummy-app',
+    '/yono-india',
     '/deposit',
     '/withdraw',
     '/rewards',
