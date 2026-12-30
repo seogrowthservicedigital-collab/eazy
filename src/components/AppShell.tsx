@@ -54,9 +54,9 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   }
 
   return (
-    <div className="min-h-screen bg-[#22527D] text-white flex flex-col">
+    <div className="min-h-screen bg-gradient-to-b from-[#0B1F33] via-[#102A45] to-[#0B1F33] text-white flex flex-col">
       {/* Top Navbar */}
-      <header className="sticky top-0 z-40 bg-[#3C8AED] shadow-md border-b border-white/15">
+      <header className="sticky top-0 z-40 bg-[#0F2942]/90 backdrop-blur-md shadow-lg border-b border-white/10">
         <div className="max-w-5xl mx-auto px-3 h-14 flex items-center justify-between gap-2">
           {/* Left: Hamburger + Logo */}
           <div className="flex items-center gap-2.5">
@@ -306,7 +306,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
       <main className="flex-1 pb-20">{children}</main>
 
       {/* Persistent Sticky Bottom Tab Bar */}
-      <nav className="fixed bottom-0 inset-x-0 z-40 bg-[#3C8AED] border-t border-white/15 shadow-lg">
+      <nav className="fixed bottom-0 inset-x-0 z-40 bg-[#0F2942]/95 backdrop-blur-md border-t border-white/10 shadow-2xl">
         <div className="max-w-5xl mx-auto grid grid-cols-4 h-16">
           {[
             { href: '/deposit', label: 'Add money', icon: Wallet },

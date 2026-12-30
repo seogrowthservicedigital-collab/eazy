@@ -85,7 +85,7 @@ export default function HomePage() {
   return (
     <div className="max-w-4xl mx-auto px-3 py-4 space-y-6">
       {/* 1. Live Winner / Prize Ticker Bar */}
-      <div className="bg-[#1B4266] border border-white/10 rounded-xl px-3.5 py-2 flex flex-wrap items-center justify-between gap-2 text-xs shadow">
+      <div className="bg-[#13314F]/90 backdrop-blur-sm border border-white/10 rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs shadow-md">
         <div className="flex items-center gap-2 font-bold text-[#FFD400]">
           <span>{settings?.announcementText || '€36M awarded in prizes 🏆'}</span>
         </div>
@@ -96,7 +96,7 @@ export default function HomePage() {
       </div>
 
       {/* 2. Hero Banner */}
-      <section className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#2D75D8] via-[#3C8AED] to-[#1E56A0] p-6 sm:p-8 shadow-xl border border-white/15">
+      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1D4ED8] via-[#2563EB] to-[#0F2942] p-6 sm:p-9 shadow-2xl border border-white/15">
         <div className="relative z-10 max-w-lg space-y-3">
           <div className="inline-flex items-center gap-1.5 bg-white/15 px-3 py-1 rounded-full text-xs font-bold text-[#FFD400]">
             <Sparkles className="w-3.5 h-3.5" />
@@ -141,7 +141,7 @@ export default function HomePage() {
             <Link
               key={game.slug}
               href={`/${game.slug}`}
-              className="group relative rounded-2xl overflow-hidden bg-[#366EA2] border border-white/15 shadow-md hover:shadow-xl hover:-translate-y-0.5 transition flex flex-col"
+              className="group relative rounded-2xl overflow-hidden bg-[#13314F] border border-white/10 shadow-lg hover:shadow-2xl hover:border-[#FFD400]/50 hover:-translate-y-1 transition-all duration-200 flex flex-col"
             >
               <div className={`h-24 bg-gradient-to-br ${game.gradient} flex items-center justify-center relative`}>
                 <span className="text-5xl drop-shadow group-hover:scale-110 transition">{game.emoji}</span>
@@ -156,7 +156,7 @@ export default function HomePage() {
                   </span>
                 )}
               </div>
-              <div className="p-3 flex-1 flex flex-col justify-between bg-[#2B5D8C]">
+              <div className="p-3 flex-1 flex flex-col justify-between bg-[#13314F]">
                 <div>
                   <h3 className="font-bold text-sm text-white group-hover:text-[#FFD400] transition">
                     {game.name}
