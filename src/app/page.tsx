@@ -393,25 +393,32 @@ export default function HomePage() {
 
       {/* 7. Internal Linking & SEO Directory */}
       <section className="bg-[#1B4266] border border-white/10 rounded-2xl p-5 space-y-3 text-xs text-sky-200">
-        <h2 className="text-sm font-extrabold text-white">Explore EazyEarning (eazyearning.com)</h2>
+        <h2 className="text-sm font-extrabold text-white">
+          Explore <a href="https://eazyearning.com/" className="text-[#FFD400] hover:underline">eazyearning.com</a>
+        </h2>
         <div className="flex flex-wrap gap-2">
           {INITIAL_GAMES.map((g) => (
-            <Link key={g.slug} href={`/${g.slug}`} className="bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-full">
+            <a key={g.slug} href={`/${g.slug}`} className="bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-full">
               {g.name}
-            </Link>
+            </a>
           ))}
         </div>
         <div className="flex flex-wrap gap-3 pt-2 border-t border-white/10">
-          <Link href="/deposit" className="hover:text-[#FFD400]">Add Money (UPI &amp; PayPal)</Link>
-          <Link href="/withdraw" className="hover:text-[#FFD400]">Withdraw</Link>
-          <Link href="/rewards" className="hover:text-[#FFD400]">Rewards</Link>
-          <Link href="/results" className="hover:text-[#FFD400]">Results</Link>
-          <Link href="/blog" className="hover:text-[#FFD400]">Blog &amp; Guides</Link>
-          <Link href="/about" className="hover:text-[#FFD400]">About Us</Link>
-          <Link href="/user-verification" className="hover:text-[#FFD400]">KYC Verification</Link>
-          <Link href="/guides/play-rummy-online-real-money-india" className="hover:text-[#FFD400]">Rummy India Guide</Link>
-          <Link href="/guides/play-rummy-online-real-money-worldwide" className="hover:text-[#FFD400]">Rummy Worldwide Guide</Link>
-          <Link href="/sitemap.xml" className="hover:text-[#FFD400]">Sitemap</Link>
+          <a href="/yono-games" className="hover:text-[#FFD400]">All YONO Games</a>
+          <a href="/yono-rummy" className="hover:text-[#FFD400]">YONO Rummy</a>
+          <a href="/yono-vip-games" className="hover:text-[#FFD400]">YONO VIP Games</a>
+          <a href="/yono-games-download" className="hover:text-[#FFD400]">YONO Games Download</a>
+          <a href="/yono-rummy-app" className="hover:text-[#FFD400]">YONO Rummy App</a>
+          <a href="/yono-rummy-store" className="hover:text-[#FFD400]">YONO Rummy Store</a>
+          <a href="/yono-india" className="hover:text-[#FFD400]">YONO India</a>
+          <a href="/deposit" className="hover:text-[#FFD400]">Add Money (UPI &amp; PayPal)</a>
+          <a href="/withdraw" className="hover:text-[#FFD400]">Withdraw</a>
+          <a href="/rewards" className="hover:text-[#FFD400]">Rewards</a>
+          <a href="/results" className="hover:text-[#FFD400]">Results</a>
+          <a href="/blog" className="hover:text-[#FFD400]">Blog &amp; Guides</a>
+          <a href="/about" className="hover:text-[#FFD400]">About Us</a>
+          <a href="/user-verification" className="hover:text-[#FFD400]">KYC Verification</a>
+          <a href="/sitemap.xml" className="hover:text-[#FFD400]">Sitemap</a>
         </div>
       </section>
     </div>
