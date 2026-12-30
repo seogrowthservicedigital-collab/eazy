@@ -311,28 +311,28 @@ export default function HomePage() {
           </h2>
           <div className="flex flex-wrap gap-2 text-xs">
             {[
-              'Game Rummy',
-              'Gold Rummy',
-              '1Win game',
-              'Spin Crush',
-              'Yono Slots',
-              'Rummy 888',
-              'Rummy 91',
-              'Yono VIP',
-              'Rummy Ludo',
-              'Ind Rummy',
-              'Joy Rummy',
-              'GOGO Rummy',
-              'Teen Patti Master',
-              'Teen Patti Gold',
-              'Club INR',
+              { name: 'Game Rummy', slug: 'game-rummy' },
+              { name: 'Gold Rummy', slug: 'gold-rummy' },
+              { name: '1Win game', slug: '1win-game' },
+              { name: 'Spin Crush', slug: 'spin-crush' },
+              { name: 'Yono Slots', slug: 'yono-slots' },
+              { name: 'Rummy 888', slug: 'rummy-888' },
+              { name: 'Rummy 91', slug: 'rummy-91' },
+              { name: 'Yono VIP', slug: 'yono-vip' },
+              { name: 'Rummy Ludo', slug: 'rummy-ludo' },
+              { name: 'Ind Rummy', slug: 'ind-rummy' },
+              { name: 'Joy Rummy', slug: 'joy-rummy' },
+              { name: 'GOGO Rummy', slug: 'gogo-rummy' },
+              { name: 'Teen Patti Master', slug: 'teen-patti-master' },
+              { name: 'Teen Patti Gold', slug: 'teen-patti-gold' },
+              { name: 'Club INR', slug: 'club-inr' },
             ].map((kw) => (
               <Link
-                key={kw}
-                href="/yono-rummy"
+                key={kw.slug}
+                href={`/${kw.slug}`}
                 className="bg-[#1E476D] hover:bg-[#3C8AED] border border-white/10 px-3 py-1 rounded-full font-bold text-sky-100 hover:text-white transition"
               >
-                {kw}
+                {kw.name}
               </Link>
             ))}
           </div>
