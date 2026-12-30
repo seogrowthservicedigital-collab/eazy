@@ -55,7 +55,7 @@ const FAQS = [
 ];
 
 export default function HomePage() {
-  const { settings, t, formatPrice, geo } = useApp();
+  const { user, settings, t, formatPrice, geo } = useApp();
   const [tickerIdx, setTickerIdx] = useState(0);
   const [currency, setCurrency] = useState<'EUR' | 'COINS'>('EUR');
   const [leaders, setLeaders] = useState<LeaderRow[]>([]);
@@ -163,14 +163,25 @@ export default function HomePage() {
                   </h3>
                   <p className="text-[11px] text-sky-200 truncate">{game.subtitle}</p>
                 </div>
-                <div className="mt-2 flex items-center justify-between text-[11px] text-sky-100">
+                <div className="mt-2 flex items-center justify-between gap-1 text-[11px] text-sky-100">
                   <span className="flex items-center gap-1">
                     <Users className="w-3 h-3 text-emerald-400" />
                     {game.activePlayers.toLocaleString()}
                   </span>
-                  <span className="bg-[#FFD400] text-[#1A365D] font-black px-2 py-0.5 rounded-full text-[10px]">
-                    Play
-                  </span>
+                  <div className="flex items-center gap-1">
+                    <span
+                      onClick={(e) => {
+                        e.preventDefault();
+                        window.location.href = `/deposit?ref=${user?.referralCode || 'EAZY2026'}&game=${game.slug}`;
+                      }}
+                      className="bg-emerald-500 hover:bg-emerald-400 text-white font-black px-2 py-0.5 rounded-full text-[10px] cursor-pointer"
+                    >
+                      Download
+                    </span>
+                    <span className="bg-[#FFD400] text-[#1A365D] font-black px-2 py-0.5 rounded-full text-[10px]">
+                      Play
+                    </span>
+                  </div>
                 </div>
               </div>
             </Link>

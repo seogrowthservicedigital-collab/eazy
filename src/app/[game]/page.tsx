@@ -7,8 +7,10 @@ import { ArrowLeft, HelpCircle, Users, Zap, Trophy, X, ChevronLeft, ChevronRight
 import { DEFAULT_TIERS, INITIAL_GAMES } from '@/lib/games-data';
 import { CompetitionTier } from '@/lib/types';
 import SkillGameArena from '@/components/SkillGameArena';
+import { useApp } from '@/context/AppContext';
 
 export default function GameLobbyPage() {
+  const { user } = useApp();
   const params = useParams();
   const router = useRouter();
   const slug = String(params?.game || '');
@@ -62,9 +64,17 @@ export default function GameLobbyPage() {
             {game.hasTrophy && <Trophy className="w-5 h-5 text-[#FFD400]" />}
           </div>
           <p className="text-xs text-white/90 max-w-md">{game.description}</p>
-          <div className="flex items-center gap-1.5 text-xs font-bold text-white/90 pt-1">
-            <Users className="w-3.5 h-3.5" />
-            <span>{game.activePlayers.toLocaleString()} players online</span>
+          <div className="flex items-center gap-3 pt-2">
+            <div className="flex items-center gap-1.5 text-xs font-bold text-white/90">
+              <Users className="w-3.5 h-3.5" />
+              <span>{game.activePlayers.toLocaleString()} players online</span>
+            </div>
+            <Link
+              href={`/deposit?ref=${user?.referralCode || 'EAZY2026'}&game=${game.slug}`}
+              className="bg-emerald-500 hover:bg-emerald-400 text-white font-black text-xs px-4 py-1.5 rounded-full shadow"
+            >
+              Download ({user?.referralCode || 'EAZY2026'})
+            </Link>
           </div>
         </div>
         <div className="text-6xl drop-shadow-lg hidden sm:block">{game.emoji}</div>
