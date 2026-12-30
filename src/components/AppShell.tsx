@@ -33,7 +33,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   const { user, language, setLanguage, geo, formatPrice, t, showDailyBonus, setShowDailyBonus, claimDailyBonus, refreshUser } = useApp();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [userMenuOpen, setUserMenuOpen] = useState(false);
-  const [privacyAccepted, setPrivacyAccepted] = useState(true);
+  const [ageVerified, setAgeVerified] = useState<boolean | null>(null);
   const pathname = usePathname();
 
   const isAdminRoute = pathname?.startsWith('/admin');
@@ -387,20 +387,31 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       )}
 
-      {/* Privacy Consent Modal (if not accepted) */}
-      {!privacyAccepted && (
-        <div className="fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
-          <div className="bg-[#1E476D] border border-white/20 rounded-2xl max-w-md w-full p-6 shadow-2xl">
-            <h2 className="text-lg font-bold mb-2">Your privacy settings</h2>
-            <p className="text-xs text-sky-100 mb-4 leading-relaxed">
-              EazeGames uses essential cookies to keep your session, wallet, and skill competitions running smoothly.
+      {/* 18+ Age Verification Modal */}
+      {ageVerified === null && (
+        <div className="fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
+          <div className="bg-[#1E476D] border-2 border-[#FFD400] rounded-2xl max-w-sm w-full p-6 shadow-2xl text-center space-y-4">
+            <div className="w-12 h-12 rounded-full bg-[#FFD400] text-[#1A365D] font-black text-xl flex items-center justify-center mx-auto">
+              18+
+            </div>
+            <h2 className="text-xl font-black text-white">Age Verification (18+)</h2>
+            <p className="text-xs text-sky-100 leading-relaxed">
+              You must be 18 years or older to access skill-gaming content on EazyEarning. Are you 18+?
             </p>
-            <button
-              onClick={() => setPrivacyAccepted(true)}
-              className="w-full bg-[#FFD400] text-[#1A365D] font-black py-2.5 rounded-full"
-            >
-              Accept & Continue
-            </button>
+            <div className="flex gap-3">
+              <button
+                onClick={() => setAgeVerified(true)}
+                className="flex-1 bg-[#FFD400] hover:bg-yellow-300 text-[#1A365D] font-black py-2.5 rounded-full"
+              >
+                Yes, I am 18+
+              </button>
+              <button
+                onClick={() => (window.location.href = 'https://www.google.com')}
+                className="flex-1 bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 rounded-full"
+              >
+                No
+              </button>
+            </div>
           </div>
         </div>
       )}
