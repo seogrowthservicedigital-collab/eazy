@@ -104,6 +104,34 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: true });
   }
 
+  if (action === 'addGame') {
+    const slug = String(body.slug || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9-]/g, '-');
+    if (!slug || db.games.some((g) => g.slug === slug)) {
+      return NextResponse.json({ error: 'Invalid or duplicate slug' }, { status: 400 });
+    }
+    db.games.unshift({
+      slug,
+      name: String(body.name || slug),
+      subtitle: String(body.subtitle || 'Skill Game'),
+      activePlayers: Number(body.activePlayers) || 1200,
+      category: body.category || 'Cards',
+      gradient: 'from-amber-400 via-orange-500 to-rose-600',
+      accentColor: '#F59E0B',
+      emoji: String(body.emoji || '🎮'),
+      description: String(body.description || 'Compete in fair skill-based matches.'),
+      howToPlaySlides: [
+        { title: 'Join Match', body: 'Select a Practice or Cash tier.' },
+        { title: 'Score High', body: 'Outscore your opponent to win.' },
+      ],
+      strategyTips: ['Practice with EazeCoins first.'],
+      enabled: true,
+    });
+    writeDb(db);
+    return NextResponse.json({ ok: true });
+  }
+
   if (action === 'updateSettings') {
     db.settings = { ...db.settings, ...body.settings };
     writeDb(db);

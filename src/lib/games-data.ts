@@ -51,6 +51,30 @@ export const DEFAULT_TIERS: CompetitionTier[] = [
 
 export const INITIAL_GAMES: GameConfig[] = [
   {
+    slug: 'yono-rummy',
+    name: 'Yono Rummy',
+    subtitle: 'All Yono Rummy & APK',
+    activePlayers: 8450,
+    hasTrophy: true,
+    hasBlitz: true,
+    category: 'Cards',
+    gradient: 'from-amber-400 via-orange-500 to-rose-600',
+    accentColor: '#F59E0B',
+    emoji: '🃏',
+    description:
+      'Play All Yono Rummy Games online & via Yono Rummy Game APK. Compete in 13-card Indian Rummy, Points, Pool & Deals Rummy with instant UPI & Bank payouts.',
+    howToPlaySlides: [
+      { title: 'Form Pure Sequence', body: 'Arrange 13 cards into valid sequences & sets. At least one Pure Sequence is mandatory.' },
+      { title: 'Use Joker & Wilds', body: 'Use printed and wild Jokers to complete impure sequences and sets faster.' },
+      { title: 'Instant UPI Cashout', body: 'Declare first with 0 points to win cash prizes and withdraw via UPI/Paytm.' },
+    ],
+    strategyTips: [
+      'Always build your Pure Sequence first to avoid full 80-point penalties.',
+      'Discard high-value cards (K, Q, J, A) early if they do not fit a sequence.',
+    ],
+    enabled: true,
+  },
+  {
     slug: 'bubble-shooter',
     name: 'Bubble Shooter',
     subtitle: 'Precision Bubble Popping',

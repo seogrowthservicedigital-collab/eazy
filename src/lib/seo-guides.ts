@@ -10,26 +10,26 @@ export interface SeoGuide {
 }
 
 const RUMMY_TOPICS = [
-  'play-rummy-online-real-money',
-  '13-card-indian-rummy-rules',
-  'rummy-cash-game-upi-withdrawal',
-  'skill-rummy-tournaments-india',
-  'rummy-strategy-pure-sequence',
-  'gin-rummy-online-cash-prizes',
-  'rummy-points-calculation-guide',
-  'rummy-joker-card-tips-tricks',
-  'best-rummy-app-instant-payout',
-  'rummy-club-worldwide-championship',
-  'pool-rummy-101-201-guide',
-  'deals-rummy-winning-formula',
-  'rummy-free-practice-eazecoins',
-  'rummy-bonus-cash-welcome-offer',
-  'rummy-kyc-verification-fast',
-  'rummy-paytm-phonepe-gpay-deposit',
-  'rummy-bank-transfer-withdrawal',
-  'rummy-daily-login-streak-rewards',
-  'rummy-gold-gala-multiplayer',
-  'rummy-beginner-to-pro-course',
+  'yono-rummy-game-apk-download',
+  'all-yono-rummy-game-list',
+  'yono-rummy-real-money-india',
+  'yono-rummy-51-bonus-offer',
+  'yono-rummy-upi-withdrawal',
+  '13-card-yono-rummy-rules',
+  'yono-rummy-tournaments-india',
+  'yono-rummy-strategy-pure-sequence',
+  'gin-rummy-yono-cash-prizes',
+  'yono-rummy-points-calculation-guide',
+  'yono-rummy-joker-card-tips-tricks',
+  'best-yono-rummy-app-instant-payout',
+  'yono-rummy-club-worldwide-championship',
+  'yono-pool-rummy-101-201-guide',
+  'yono-deals-rummy-winning-formula',
+  'yono-rummy-free-practice-eazecoins',
+  'yono-rummy-kyc-verification-fast',
+  'yono-rummy-paytm-phonepe-gpay-deposit',
+  'yono-rummy-daily-login-streak-rewards',
+  'yono-rummy-gold-gala-multiplayer',
 ];
 
 const REGIONS = [
@@ -59,8 +59,8 @@ export const ALL_SEO_GUIDES: SeoGuide[] = (() => {
         title: `${cleanTopic.replace(/\b\w/g, (c) => c.toUpperCase())} in ${cleanRegion} | EazyEarning`,
         keyword: `${cleanTopic} ${cleanRegion}`,
         region: cleanRegion,
-        gameSlug: 'rummy',
-        gameName: 'Skill Rummy',
+        gameSlug: 'yono-rummy',
+        gameName: 'Yono Rummy',
       });
     }
   }
