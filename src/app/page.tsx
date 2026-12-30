@@ -303,6 +303,83 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 6.5 Teen Patti Master | All Yono Games & Rummy Guide (Homepage SEO Section) */}
+      <section className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-5 sm:p-6 space-y-5">
+        <div className="space-y-2">
+          <h2 className="text-xl font-black text-[#FFD400]">
+            Teen Patti Master | Teen Patti Master APK | All Yono Games &amp; Teen Patti Master Game
+          </h2>
+          <div className="flex flex-wrap gap-2 text-xs">
+            {[
+              'Game Rummy',
+              'Gold Rummy',
+              '1Win game',
+              'Spin Crush',
+              'Yono Slots',
+              'Rummy 888',
+              'Rummy 91',
+              'Yono VIP',
+              'Rummy Ludo',
+              'Ind Rummy',
+              'Joy Rummy',
+              'GOGO Rummy',
+              'Teen Patti Master',
+              'Teen Patti Gold',
+              'Club INR',
+            ].map((kw) => (
+              <Link
+                key={kw}
+                href="/yono-rummy"
+                className="bg-[#1E476D] hover:bg-[#3C8AED] border border-white/10 px-3 py-1 rounded-full font-bold text-sky-100 hover:text-white transition"
+              >
+                {kw}
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div className="space-y-3 text-sm text-sky-100 leading-relaxed">
+          <p>
+            <strong>Teen Patti Master</strong> एक लोकप्रिय कार्ड-गेम नाम है, जिसे मोबाइल पर Teen Patti के डिजिटल अनुभव के लिए खोजा जाता है। अगर आप{' '}
+            <strong>Teen Patti Master APK</strong>, <strong>Teen Patti Master Download</strong>, <strong>Teen Patti Master Game</strong> या{' '}
+            <strong>Teen Patti Master 2026</strong> के बारे में जानकारी ढूंढ रहे हैं, तो इस गाइड में आपको इन सभी से जुड़ी जरूरी जानकारी एक जगह मिलेगी।
+          </p>
+          <p>
+            किसी भी APK को डाउनलोड करने से पहले उसके स्रोत, version और permissions की जांच करना जरूरी है। खासकर{' '}
+            <strong>Teen Patti Master APK Download</strong> करते समय किसी अनजान वेबसाइट से मिलने वाली फाइल को बिना जांचे इंस्टॉल नहीं करना चाहिए।
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-sky-100">
+          {[
+            { name: 'Spin Crush', desc: 'Online game-related search; current version और features संबंधित platform पर verify करें।' },
+            { name: 'Joy Rummy', desc: 'Rummy category keyword जहाँ cards को arrange करके valid combinations बनाए जाते हैं।' },
+            { name: 'Yono Slots', desc: 'Slots-related gaming term; authenticity, terms और rules जरूर check करें।' },
+            { name: 'Rummy 888', desc: 'Rummy category search term; available game modes और version independently check करें।' },
+            { name: 'Teen Patti Gold', desc: 'Teen Patti category का अलग gaming name; इसका interface और gameplay अलग हो सकता है।' },
+            { name: 'GOGO Rummy & Rummy 91', desc: 'Popular Rummy search keywords; उपलब्ध modes particular version पर निर्भर करते हैं।' },
+            { name: 'Yono VIP & Ind Rummy', desc: 'Online gaming keywords; security information और platform details verify करें।' },
+            { name: 'Game Rummy & Rummy Ludo', desc: 'Rummy और Ludo categories के popular gaming keywords।' },
+          ].map((item) => (
+            <div key={item.name} className="bg-[#1E476D] border border-white/10 rounded-xl p-3.5 space-y-1">
+              <h3 className="font-bold text-[#FFD400]">{item.name}</h3>
+              <p className="text-sky-100/90">{item.desc}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="bg-[#1E476D] border border-white/10 rounded-xl p-4 space-y-2 text-xs text-sky-100">
+          <h3 className="font-bold text-sm text-[#FFD400]">Safety Tips &amp; Disclaimer</h3>
+          <ul className="list-disc list-inside space-y-1">
+            <li>Unknown APK files से बचें और permissions जरूर पढ़ें।</li>
+            <li>OTP और password कभी किसी के साथ share न करें।</li>
+            <li>
+              <strong>Disclaimer:</strong> यह content केवल informational और educational purpose के लिए है। Real-money features उपलब्ध होने पर applicable laws और 18+ age requirements का पालन करें।
+            </li>
+          </ul>
+        </div>
+      </section>
+
       {/* 7. Internal Linking & SEO Directory */}
       <section className="bg-[#1B4266] border border-white/10 rounded-2xl p-5 space-y-3 text-xs text-sky-200">
         <h2 className="text-sm font-extrabold text-white">Explore EazyEarning (eazyearning.com)</h2>
