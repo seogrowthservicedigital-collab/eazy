@@ -68,10 +68,8 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
               <Menu className="w-5 h-5 text-white" />
             </button>
             <Link href="/" className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full bg-[#FFD400] text-[#1A365D] font-black text-lg flex items-center justify-center shadow">
-                E
-              </div>
-              <span className="font-bold text-lg tracking-tight hidden sm:inline">EazeGames</span>
+              <img src="/logo.svg" alt="EazyEarning Logo" width={32} height={32} className="w-8 h-8 rounded-lg shadow" />
+              <span className="font-bold text-lg tracking-tight hidden sm:inline">EazyEarning</span>
             </Link>
           </div>
 
@@ -338,54 +336,6 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
           })}
         </div>
       </nav>
-
-      {/* Daily Login Bonus Modal */}
-      {showDailyBonus && (
-        <div className="fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
-          <div className="bg-[#285B8B] border-2 border-[#FFD400] rounded-2xl max-w-md w-full p-5 shadow-2xl text-center">
-            <div className="flex items-center justify-center gap-2 text-[#FFD400] font-black text-xl mb-1">
-              <Sparkles className="w-6 h-6" />
-              <span>Daily Login Bonus!</span>
-            </div>
-            <p className="text-xs text-sky-100 mb-4">
-              Come back every day to build your streak and earn EazeCoins & Bonus Cash.
-            </p>
-            <div className="grid grid-cols-7 gap-1.5 mb-5">
-              {[1, 2, 3, 4, 5, 6, 7].map((day) => {
-                const current = ((user?.loginStreak ?? 0) % 7) + 1;
-                const isToday = day === current;
-                return (
-                  <div
-                    key={day}
-                    className={`rounded-xl p-2 text-center border ${
-                      isToday
-                        ? 'bg-[#FFD400] text-[#1A365D] border-white font-black scale-105'
-                        : 'bg-[#1E476D] border-white/15 text-white/80'
-                    }`}
-                  >
-                    <div className="text-[10px]">Day {day}</div>
-                    <div className="text-xs font-bold mt-1">{day === 7 ? '€0.20' : `+${day * 5}G`}</div>
-                  </div>
-                );
-              })}
-            </div>
-            <div className="flex gap-2">
-              <button
-                onClick={claimDailyBonus}
-                className="flex-1 bg-[#FFD400] hover:bg-yellow-300 text-[#1A365D] font-black py-2.5 rounded-full shadow-lg transition"
-              >
-                Claim Bonus
-              </button>
-              <button
-                onClick={() => setShowDailyBonus(false)}
-                className="px-4 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-xs font-bold"
-              >
-                Later
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
 
       {/* 18+ Age Verification Modal */}
       {ageVerified === null && (
