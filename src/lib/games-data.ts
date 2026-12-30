@@ -99,4 +99,5 @@ export const INITIAL_GAMES: GameConfig[] = [
   makeGame('gogo-rummy', 'GOGO Rummy', 'GOGO Rummy Club', 2190, '🚀', 'from-indigo-500 via-purple-500 to-pink-500', 'Cards'),
   makeGame('teen-patti-gold', 'Teen Patti Gold', '3-Card Gold Edition', 2050, '💎', 'from-yellow-500 via-amber-600 to-red-600', 'Cards'),
   makeGame('club-inr', 'Club INR', 'INR Cash Club', 1890, '₹', 'from-emerald-500 via-green-600 to-teal-700', 'Cards'),
+  makeGame('diwa-game', 'Diwa Game', 'Diwa Skill & Cash Game', 1760, '🪔', 'from-orange-500 via-amber-500 to-yellow-500', 'Arcade', true),
 ];

@@ -153,6 +153,33 @@ export default function GameLobbyPage() {
         </ul>
       </div>
 
+      {/* Full SEO Content, Rules, Safety & FAQ */}
+      <article className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-5 space-y-4 text-sm text-sky-100 leading-relaxed">
+        <h2 className="text-lg font-black text-[#FFD400]">
+          {game.name} | {game.name} APK &amp; Online Skill Guide ({game.subtitle})
+        </h2>
+        <p>
+          <strong>{game.name}</strong> ({game.subtitle}) is one of the most popular skill-based games on{' '}
+          <Link href="/" className="text-[#FFD400] underline font-bold">
+            EazyEarning (eazyearning.com)
+          </Link>
+          . Players across India and Worldwide can practice {game.name} for free using EazeCoins or enter fair
+          head-to-head and 6-player Gold Gala competitions with instant UPI, Paytm, PayPal, and Bank payouts.
+        </p>
+        <h3 className="font-bold text-white">How to Play {game.name} &amp; Win</h3>
+        <p>
+          Every match on EazyEarning gives both players identical starting conditions. Focus on speed, accuracy, and
+          smart combinations. You can start with Practice (3 EazeCoins) and move up to Starter, Rookie Royal, Cash
+          Clash, or Gold Gala.
+        </p>
+        <h3 className="font-bold text-white">Safety Tips &amp; Disclaimer</h3>
+        <ul className="list-disc list-inside text-xs space-y-1">
+          <li>Always verify APK source and app permissions before installing any third-party file.</li>
+          <li>Never share your OTP, password, or bank PIN with anyone.</li>
+          <li>This content is for informational and skill-gaming purposes (18+ only).</li>
+        </ul>
+      </article>
+
       {/* How To Play Modal */}
       {showHowToPlay && (
         <div className="fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
