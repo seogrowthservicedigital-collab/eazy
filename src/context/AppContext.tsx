@@ -56,10 +56,6 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       const data = await res.json();
       if (data.user) {
         setUser(data.user);
-        const today = new Date().toISOString().slice(0, 10);
-        if (data.user.lastLoginBonusDate !== today) {
-          setShowDailyBonus(true);
-        }
       }
       if (data.settings) setSettings(data.settings);
     } catch (e) {
