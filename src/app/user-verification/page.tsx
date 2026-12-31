@@ -69,7 +69,7 @@ export default function VerificationPage() {
         </div>
       )}
 
-      <form onSubmit={submitKyc} className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-5 space-y-3">
+      <form onSubmit={submitKyc} className="eaze-card p-5 space-y-3">
         <div>
           <label className="block text-xs font-bold text-sky-200 mb-1">Full Legal Name</label>
           <input

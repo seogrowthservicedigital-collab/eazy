@@ -31,7 +31,7 @@ export default function LoginPage() {
 
   return (
     <div className="max-w-md mx-auto px-4 py-10">
-      <div className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-6 space-y-4 shadow-xl">
+      <div className="eaze-card p-6 space-y-4 shadow-xl">
         <h1 className="text-2xl font-black text-center">Log In</h1>
         {err && <div className="bg-rose-500/20 border border-rose-400 text-rose-200 text-xs p-3 rounded-xl">{err}</div>}
         <form onSubmit={handleSubmit} className="space-y-3">

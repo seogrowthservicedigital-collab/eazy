@@ -48,7 +48,7 @@ export default function SettingsPage() {
         </div>
       )}
 
-      <form onSubmit={save} className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-5 space-y-3">
+      <form onSubmit={save} className="eaze-card p-5 space-y-3">
         <label className="block text-xs font-bold text-sky-200">Username</label>
         <input
           type="text"

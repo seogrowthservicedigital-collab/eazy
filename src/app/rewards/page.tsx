@@ -60,7 +60,7 @@ export default function RewardsPage() {
       </div>
 
       {/* Puzzle Pursuit */}
-      <section className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-5 space-y-4">
+      <section className="eaze-card p-5 space-y-4">
         <div className="flex items-center justify-between">
           <div>
             <div className="text-xs font-bold text-[#FFD400] flex items-center gap-1">

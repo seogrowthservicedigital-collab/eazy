@@ -3,5 +3,26 @@
 @layer base {
   body {
     font-family: var(--font-roboto), system-ui, -apple-system, sans-serif;
+    background-color: #0b1f33;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .eaze-card {
+    @apply bg-[#13314F]/90 backdrop-blur-sm border border-white/10 rounded-2xl shadow-lg;
+  }
+  .eaze-panel {
+    @apply bg-[#0F2942]/90 border border-white/10 rounded-xl;
+  }
+  .eaze-btn-gold {
+    @apply bg-[#FFD400] hover:bg-yellow-300 text-[#1A365D] font-black rounded-full shadow-md transition-all duration-150 active:scale-95;
+  }
+  .eaze-btn-emerald {
+    @apply bg-emerald-700 hover:bg-emerald-600 text-white font-black rounded-full shadow-md transition-all duration-150 active:scale-95;
+  }
+  .eaze-input {
+    @apply w-full bg-[#0B1F33] border border-white/15 focus:border-[#FFD400] focus:outline-none rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-sky-300/50 transition;
   }
 }
