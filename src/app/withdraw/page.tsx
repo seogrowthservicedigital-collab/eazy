@@ -66,7 +66,7 @@ export default function WithdrawPage() {
       )}
       {err && <div className="bg-rose-500/20 border border-rose-400 text-rose-200 p-3 rounded-xl text-sm">{err}</div>}
 
-      <form onSubmit={handleSubmit} className="eaze-card p-5 space-y-4">
+      <form onSubmit={handleSubmit} className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-5 space-y-4">
         <div>
           <label className="block text-xs font-bold text-sky-200 mb-1">Account Holder Name</label>
           <input

@@ -90,7 +90,7 @@ export default function DepositPage() {
       )}
 
       {/* Cash Welcome Bonus Tiers */}
-      <section className="eaze-card p-5 space-y-4">
+      <section className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-5 space-y-4">
         <div className="flex items-center justify-between">
           <div>
             <h2 className="text-lg font-black text-[#FFD400]">100% Welcome Bonus Cash</h2>
@@ -123,7 +123,7 @@ export default function DepositPage() {
       </section>
 
       {/* EazeCoins Packs */}
-      <section className="eaze-card p-5 space-y-3">
+      <section className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-5 space-y-3">
         <h2 className="text-base font-extrabold">EazeCoins Packs</h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
           {COIN_PACKS.map((p) => (
@@ -146,7 +146,7 @@ export default function DepositPage() {
       </section>
 
       {/* Payment Methods */}
-      <section className="eaze-card p-5 space-y-3">
+      <section className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-5 space-y-3">
         <h2 className="text-sm font-bold flex items-center gap-2">
           <CreditCard className="w-4 h-4 text-[#FFD400]" />
           <span>Select Payment Method</span>

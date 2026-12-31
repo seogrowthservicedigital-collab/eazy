@@ -33,7 +33,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   const { user, language, setLanguage, geo, formatPrice, t, showDailyBonus, setShowDailyBonus, claimDailyBonus, refreshUser } = useApp();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [userMenuOpen, setUserMenuOpen] = useState(false);
-  const [ageVerified, setAgeVerified] = useState<boolean | null>(null);
+  const [privacyAccepted, setPrivacyAccepted] = useState(true);
   const pathname = usePathname();
 
   const isAdminRoute = pathname?.startsWith('/admin');
@@ -54,9 +54,9 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#0B1F33] via-[#102A45] to-[#0B1F33] text-white flex flex-col">
+    <div className="min-h-screen bg-[#22527D] text-white flex flex-col">
       {/* Top Navbar */}
-      <header className="sticky top-0 z-40 bg-[#0F2942]/90 backdrop-blur-md shadow-lg border-b border-white/10">
+      <header className="sticky top-0 z-40 bg-[#3C8AED] shadow-md border-b border-white/15">
         <div className="max-w-5xl mx-auto px-3 h-14 flex items-center justify-between gap-2">
           {/* Left: Hamburger + Logo */}
           <div className="flex items-center gap-2.5">
@@ -68,8 +68,10 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
               <Menu className="w-5 h-5 text-white" />
             </button>
             <Link href="/" className="flex items-center gap-2">
-              <img src="/logo.svg" alt="EazyEarning Logo" width={32} height={32} className="w-8 h-8 rounded-lg shadow" />
-              <span className="font-bold text-lg tracking-tight hidden sm:inline">EazyEarning</span>
+              <div className="w-8 h-8 rounded-full bg-[#FFD400] text-[#1A365D] font-black text-lg flex items-center justify-center shadow">
+                E
+              </div>
+              <span className="font-bold text-lg tracking-tight hidden sm:inline">EazeGames</span>
             </Link>
           </div>
 
@@ -306,7 +308,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
       <main className="flex-1 pb-20">{children}</main>
 
       {/* Persistent Sticky Bottom Tab Bar */}
-      <nav className="fixed bottom-0 inset-x-0 z-40 bg-[#0F2942]/95 backdrop-blur-md border-t border-white/10 shadow-2xl">
+      <nav className="fixed bottom-0 inset-x-0 z-40 bg-[#3C8AED] border-t border-white/15 shadow-lg">
         <div className="max-w-5xl mx-auto grid grid-cols-4 h-16">
           {[
             { href: '/deposit', label: 'Add money', icon: Wallet },
@@ -337,31 +339,68 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </nav>
 
-      {/* 18+ Age Verification Modal */}
-      {ageVerified === null && (
-        <div className="fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
-          <div className="bg-[#1E476D] border-2 border-[#FFD400] rounded-2xl max-w-sm w-full p-6 shadow-2xl text-center space-y-4">
-            <div className="w-12 h-12 rounded-full bg-[#FFD400] text-[#1A365D] font-black text-xl flex items-center justify-center mx-auto">
-              18+
+      {/* Daily Login Bonus Modal */}
+      {showDailyBonus && (
+        <div className="fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
+          <div className="bg-[#285B8B] border-2 border-[#FFD400] rounded-2xl max-w-md w-full p-5 shadow-2xl text-center">
+            <div className="flex items-center justify-center gap-2 text-[#FFD400] font-black text-xl mb-1">
+              <Sparkles className="w-6 h-6" />
+              <span>Daily Login Bonus!</span>
             </div>
-            <h2 className="text-xl font-black text-white">Age Verification (18+)</h2>
-            <p className="text-xs text-sky-100 leading-relaxed">
-              You must be 18 years or older to access skill-gaming content on EazyEarning. Are you 18+?
+            <p className="text-xs text-sky-100 mb-4">
+              Come back every day to build your streak and earn EazeCoins & Bonus Cash.
             </p>
-            <div className="flex gap-3">
+            <div className="grid grid-cols-7 gap-1.5 mb-5">
+              {[1, 2, 3, 4, 5, 6, 7].map((day) => {
+                const current = ((user?.loginStreak ?? 0) % 7) + 1;
+                const isToday = day === current;
+                return (
+                  <div
+                    key={day}
+                    className={`rounded-xl p-2 text-center border ${
+                      isToday
+                        ? 'bg-[#FFD400] text-[#1A365D] border-white font-black scale-105'
+                        : 'bg-[#1E476D] border-white/15 text-white/80'
+                    }`}
+                  >
+                    <div className="text-[10px]">Day {day}</div>
+                    <div className="text-xs font-bold mt-1">{day === 7 ? '€0.20' : `+${day * 5}G`}</div>
+                  </div>
+                );
+              })}
+            </div>
+            <div className="flex gap-2">
               <button
-                onClick={() => setAgeVerified(true)}
-                className="flex-1 bg-[#FFD400] hover:bg-yellow-300 text-[#1A365D] font-black py-2.5 rounded-full"
+                onClick={claimDailyBonus}
+                className="flex-1 bg-[#FFD400] hover:bg-yellow-300 text-[#1A365D] font-black py-2.5 rounded-full shadow-lg transition"
               >
-                Yes, I am 18+
+                Claim Bonus
               </button>
               <button
-                onClick={() => (window.location.href = 'https://www.google.com')}
-                className="flex-1 bg-white/10 hover:bg-white/20 text-white font-bold py-2.5 rounded-full"
+                onClick={() => setShowDailyBonus(false)}
+                className="px-4 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-xs font-bold"
               >
-                No
+                Later
               </button>
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* Privacy Consent Modal (if not accepted) */}
+      {!privacyAccepted && (
+        <div className="fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
+          <div className="bg-[#1E476D] border border-white/20 rounded-2xl max-w-md w-full p-6 shadow-2xl">
+            <h2 className="text-lg font-bold mb-2">Your privacy settings</h2>
+            <p className="text-xs text-sky-100 mb-4 leading-relaxed">
+              EazeGames uses essential cookies to keep your session, wallet, and skill competitions running smoothly.
+            </p>
+            <button
+              onClick={() => setPrivacyAccepted(true)}
+              className="w-full bg-[#FFD400] text-[#1A365D] font-black py-2.5 rounded-full"
+            >
+              Accept & Continue
+            </button>
           </div>
         </div>
       )}

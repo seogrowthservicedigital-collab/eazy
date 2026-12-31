@@ -47,7 +47,7 @@ export default function YonoPillarView({ page }: { page: YonoPillarPage }) {
         <span className="text-[#FFD400] font-bold">{page.primaryKeyword}</span>
       </nav>
 
-      <header className="eaze-card p-6 space-y-3">
+      <header className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-6 space-y-3">
         <div className="inline-block bg-[#FFD400] text-[#1A365D] text-[10px] font-black px-2.5 py-1 rounded-full uppercase">
           {page.primaryKeyword} • Official Information Guide
         </div>
@@ -66,7 +66,7 @@ export default function YonoPillarView({ page }: { page: YonoPillarPage }) {
         </div>
       </header>
 
-      <div className="eaze-card p-6 space-y-6">
+      <div className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-6 space-y-6">
         {page.sections.map((sec, idx) => (
           <section key={idx} className="space-y-2.5">
             <h2 className="text-lg font-extrabold text-[#FFD400]">{sec.h2}</h2>

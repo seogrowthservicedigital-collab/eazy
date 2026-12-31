@@ -11,7 +11,7 @@ export default function ProfilePage() {
 
   return (
     <div className="max-w-2xl mx-auto px-3 py-5 space-y-5">
-      <div className="eaze-card p-6 flex items-center gap-4">
+      <div className="bg-[#2B5D8C] border border-white/15 rounded-2xl p-6 flex items-center gap-4">
         <div className="w-16 h-16 rounded-full bg-gradient-to-br from-sky-300 to-blue-700 flex items-center justify-center text-2xl font-black border-2 border-[#FFD400]">
           {user?.username?.slice(0, 2).toUpperCase() || 'GU'}
         </div>

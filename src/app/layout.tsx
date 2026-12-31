@@ -13,40 +13,35 @@ const roboto = Roboto({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://eazyearning.com'),
-  title: 'YONO Games, YONO Rummy & Skill Games | EazyEarning',
+  title: 'Win Real Money Playing Skill Games Online | India & Worldwide | EazyEarning',
   description:
-    'Play YONO Rummy, Teen Patti Master, All YONO Games & skill tournaments on EazyEarning. Instant UPI, Paytm & PayPal payouts in India & Worldwide.',
-  robots: {
-    index: true,
-    follow: true,
-  },
+    'Play 11 skill-based games online on EazyEarning (eazyearning.com) in India & Worldwide. Win real cash prizes in Solitaire, Rummy, Pool, Bingo, Bubble Shooter & more with instant UPI, Paytm, PayPal & Bank payouts.',
   keywords: [
     'eazyearning',
     'eazyearning.com',
-    'YONO Games',
-    'YONO Rummy',
-    'All YONO Games',
-    'Teen Patti Master',
-    'skill games India',
+    'skill games',
+    'win real money online India',
+    'play games earn money UPI',
+    'online rummy cash',
+    'solitaire cash tournament',
+    'worldwide skill gaming',
   ],
   alternates: {
-    canonical: 'https://eazyearning.com/',
+    canonical: 'https://eazyearning.com',
   },
   openGraph: {
     type: 'website',
-    url: 'https://eazyearning.com/',
+    url: 'https://eazyearning.com',
     siteName: 'EazyEarning',
-    title: 'YONO Games, YONO Rummy & Skill Games | EazyEarning',
+    title: 'Win Real Money Playing Skill Games Online | EazyEarning',
     description:
-      'Play YONO Rummy, Teen Patti Master, All YONO Games & skill tournaments on EazyEarning.',
-    images: [{ url: 'https://eazyearning.com/favicon.ico', width: 512, height: 512, alt: 'EazyEarning Logo' }],
+      'Compete in 11 skill games on eazyearning.com and win real cash prizes in India & Worldwide.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'YONO Games, YONO Rummy & Skill Games | EazyEarning',
+    title: 'Win Real Money Playing Skill Games Online | EazyEarning',
     description:
-      'Play YONO Rummy, Teen Patti Master, All YONO Games & skill tournaments on EazyEarning.',
-    images: ['https://eazyearning.com/favicon.ico'],
+      'Play 11 skill-based games on eazyearning.com with instant UPI, Paytm, PayPal & Bank payouts.',
   },
 };
 
@@ -55,33 +50,9 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const siteSchema = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'Organization',
-        name: 'EazyEarning',
-        url: 'https://eazyearning.com/',
-      },
-      {
-        '@type': 'WebSite',
-        name: 'EazyEarning',
-        url: 'https://eazyearning.com/',
-      },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://eazyearning.com/' },
-          { '@type': 'ListItem', position: 2, name: 'All YONO Games', item: 'https://eazyearning.com/yono-games' },
-        ],
-      },
-    ],
-  };
-
   return (
     <html lang="en" className={roboto.variable}>
       <body className="font-sans antialiased bg-[#22527D] text-white">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }} />
         <AppProvider>
           <Suspense fallback={null}>
             <AppShell>{children}</AppShell>
