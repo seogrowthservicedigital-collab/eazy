@@ -85,7 +85,7 @@ export default function HomePage() {
   return (
     <div className="max-w-4xl mx-auto px-3 py-4 space-y-6">
       {/* 1. Live Winner / Prize Ticker Bar */}
-      <div className="bg-[#13314F]/90 backdrop-blur-sm border border-white/10 rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs shadow-md">
+      <div className="bg-[#1B4266] border border-white/10 rounded-xl px-3.5 py-2 flex flex-wrap items-center justify-between gap-2 text-xs shadow">
         <div className="flex items-center gap-2 font-bold text-[#FFD400]">
           <span>{settings?.announcementText || '€36M awarded in prizes 🏆'}</span>
         </div>
@@ -96,7 +96,7 @@ export default function HomePage() {
       </div>
 
       {/* 2. Hero Banner */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1D4ED8] via-[#2563EB] to-[#0F2942] p-6 sm:p-9 shadow-2xl border border-white/15">
+      <section className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#2D75D8] via-[#3C8AED] to-[#1E56A0] p-6 sm:p-8 shadow-xl border border-white/15">
         <div className="relative z-10 max-w-lg space-y-3">
           <div className="inline-flex items-center gap-1.5 bg-white/15 px-3 py-1 rounded-full text-xs font-bold text-[#FFD400]">
             <Sparkles className="w-3.5 h-3.5" />
@@ -111,7 +111,7 @@ export default function HomePage() {
           <div className="pt-1 flex flex-wrap gap-3">
             <Link
               href="/deposit"
-              className="inline-flex items-center gap-2 bg-[#C2410C] hover:bg-orange-700 text-white font-black text-sm px-6 py-3 rounded-full shadow-lg transition transform hover:scale-105"
+              className="inline-flex items-center gap-2 bg-[#FF7A00] hover:bg-orange-500 text-white font-black text-sm px-6 py-3 rounded-full shadow-lg transition transform hover:scale-105"
             >
               GET {formatPrice(30)} BONUS
             </Link>
@@ -141,7 +141,7 @@ export default function HomePage() {
             <Link
               key={game.slug}
               href={`/${game.slug}`}
-              className="group relative rounded-2xl overflow-hidden bg-[#13314F] border border-white/10 shadow-lg hover:shadow-2xl hover:border-[#FFD400]/50 hover:-translate-y-1 transition-all duration-200 flex flex-col"
+              className="group relative rounded-2xl overflow-hidden bg-[#366EA2] border border-white/15 shadow-md hover:shadow-xl hover:-translate-y-0.5 transition flex flex-col"
             >
               <div className={`h-24 bg-gradient-to-br ${game.gradient} flex items-center justify-center relative`}>
                 <span className="text-5xl drop-shadow group-hover:scale-110 transition">{game.emoji}</span>
@@ -156,7 +156,7 @@ export default function HomePage() {
                   </span>
                 )}
               </div>
-              <div className="p-3 flex-1 flex flex-col justify-between bg-[#13314F]">
+              <div className="p-3 flex-1 flex flex-col justify-between bg-[#2B5D8C]">
                 <div>
                   <h3 className="font-bold text-sm text-white group-hover:text-[#FFD400] transition">
                     {game.name}
@@ -174,7 +174,7 @@ export default function HomePage() {
                         e.preventDefault();
                         window.location.href = `/deposit?ref=${user?.referralCode || 'EAZY2026'}&game=${game.slug}`;
                       }}
-                      className="bg-emerald-700 hover:bg-emerald-600 text-white font-black px-2 py-0.5 rounded-full text-[10px] cursor-pointer"
+                      className="bg-emerald-500 hover:bg-emerald-400 text-white font-black px-2 py-0.5 rounded-full text-[10px] cursor-pointer"
                     >
                       Download
                     </span>
@@ -240,7 +240,7 @@ export default function HomePage() {
                 </tr>
               ))}
               {currentUserRank && (
-                <tr className="bg-[#1B4266] font-bold">
+                <tr className="bg-[#3C8AED]/30 font-bold">
                   <td className="py-2.5 px-2 text-[#FFD400]">#{currentUserRank.rank}</td>
                   <td className="py-2.5 px-2">{currentUserRank.username} (You)</td>
                   <td className="py-2.5 px-2">Lvl {currentUserRank.level}</td>
@@ -393,32 +393,33 @@ export default function HomePage() {
 
       {/* 7. Internal Linking & SEO Directory */}
       <section className="bg-[#1B4266] border border-white/10 rounded-2xl p-5 space-y-3 text-xs text-sky-200">
-        <h2 className="text-sm font-extrabold text-white">
-          Explore <a href="https://eazyearning.com/" className="text-[#FFD400] hover:underline">eazyearning.com</a>
-        </h2>
+        <h2 className="text-sm font-extrabold text-white">Explore EazyEarning (eazyearning.com)</h2>
         <div className="flex flex-wrap gap-2">
           {INITIAL_GAMES.map((g) => (
-            <a key={g.slug} href={`/${g.slug}`} className="bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-full">
+            <Link key={g.slug} href={`/${g.slug}`} className="bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-full">
               {g.name}
-            </a>
+            </Link>
           ))}
         </div>
         <div className="flex flex-wrap gap-3 pt-2 border-t border-white/10">
-          <a href="/yono-games" className="hover:text-[#FFD400]">All YONO Games</a>
-          <a href="/yono-rummy" className="hover:text-[#FFD400]">YONO Rummy</a>
-          <a href="/yono-vip-games" className="hover:text-[#FFD400]">YONO VIP Games</a>
-          <a href="/yono-games-download" className="hover:text-[#FFD400]">YONO Games Download</a>
-          <a href="/yono-rummy-app" className="hover:text-[#FFD400]">YONO Rummy App</a>
-          <a href="/yono-rummy-store" className="hover:text-[#FFD400]">YONO Rummy Store</a>
-          <a href="/yono-india" className="hover:text-[#FFD400]">YONO India</a>
-          <a href="/deposit" className="hover:text-[#FFD400]">Add Money (UPI &amp; PayPal)</a>
-          <a href="/withdraw" className="hover:text-[#FFD400]">Withdraw</a>
-          <a href="/rewards" className="hover:text-[#FFD400]">Rewards</a>
-          <a href="/results" className="hover:text-[#FFD400]">Results</a>
-          <a href="/blog" className="hover:text-[#FFD400]">Blog &amp; Guides</a>
-          <a href="/about" className="hover:text-[#FFD400]">About Us</a>
-          <a href="/user-verification" className="hover:text-[#FFD400]">KYC Verification</a>
-          <a href="/sitemap.xml" className="hover:text-[#FFD400]">Sitemap</a>
+          <a href="https://eazyearning.com/" className="hover:text-[#FFD400] font-bold">eazyearning.com</a>
+          <Link href="/yono-games" className="hover:text-[#FFD400]">All YONO Games</Link>
+          <Link href="/yono-rummy" className="hover:text-[#FFD400]">YONO Rummy</Link>
+          <Link href="/yono-vip-games" className="hover:text-[#FFD400]">YONO VIP Games</Link>
+          <Link href="/yono-games-download" className="hover:text-[#FFD400]">YONO Games Download</Link>
+          <Link href="/yono-rummy-app" className="hover:text-[#FFD400]">YONO Rummy App</Link>
+          <Link href="/yono-rummy-store" className="hover:text-[#FFD400]">YONO Rummy Store</Link>
+          <Link href="/yono-india" className="hover:text-[#FFD400]">YONO India</Link>
+          <Link href="/deposit" className="hover:text-[#FFD400]">Add Money (UPI &amp; PayPal)</Link>
+          <Link href="/withdraw" className="hover:text-[#FFD400]">Withdraw</Link>
+          <Link href="/rewards" className="hover:text-[#FFD400]">Rewards</Link>
+          <Link href="/results" className="hover:text-[#FFD400]">Results</Link>
+          <Link href="/blog" className="hover:text-[#FFD400]">Blog &amp; Guides</Link>
+          <Link href="/about" className="hover:text-[#FFD400]">About Us</Link>
+          <Link href="/user-verification" className="hover:text-[#FFD400]">KYC Verification</Link>
+          <Link href="/guides/play-rummy-online-real-money-india" className="hover:text-[#FFD400]">Rummy India Guide</Link>
+          <Link href="/guides/play-rummy-online-real-money-worldwide" className="hover:text-[#FFD400]">Rummy Worldwide Guide</Link>
+          <Link href="/sitemap.xml" className="hover:text-[#FFD400]">Sitemap</Link>
         </div>
       </section>
     </div>
