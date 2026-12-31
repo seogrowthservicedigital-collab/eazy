@@ -1,7 +1,28 @@
 @import "tailwindcss";
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     font-family: var(--font-roboto), system-ui, -apple-system, sans-serif;
+    background: linear-gradient(180deg, #1b4368 0%, #22527d 45%, #163757 100%);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
   }
+}
+
+.glass-card {
+  background: rgba(43, 93, 140, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.35);
+}
+
+.glass-bar {
+  background: rgba(60, 138, 237, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
