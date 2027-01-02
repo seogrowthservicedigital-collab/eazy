@@ -1,0 +1,590 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "username": "EazeAdmin",
+      "email": "admin@eazegames.com",
+      "passwordHash": "EazeAdmin@2027",
+      "role": "admin",
+      "cashBalance": 0,
+      "bonusCash": 0,
+      "eazeCoins": 0,
+      "level": 1,
+      "xp": 0,
+      "gamesPlayed": 0,
+      "gamesWon": 0,
+      "totalWonEur": 0,
+      "kycTier": 3,
+      "kycStatus": "approved",
+      "country": "Netherlands",
+      "referralCode": "EAZEADMIN",
+      "loginStreak": 0,
+      "lastLoginBonusDate": "",
+      "soundEnabled": true,
+      "banned": false,
+      "createdAt": "2027-01-02T11:08:54.066Z"
+    }
+  ],
+  "games": [
+    {
+      "slug": "teen-patti-master",
+      "name": "Teen Patti Master",
+      "subtitle": "Teen Patti Master APK & 2026",
+      "activePlayers": 9420,
+      "hasTrophy": true,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-amber-400 via-orange-500 to-rose-600",
+      "accentColor": "#F59E0B",
+      "emoji": "🃏",
+      "description": "Play Teen Patti Master online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Teen Patti Master APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Teen Patti Master",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Teen Patti Master with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "yono-rummy",
+      "name": "Yono Rummy",
+      "subtitle": "All Yono Rummy & APK",
+      "activePlayers": 8450,
+      "hasTrophy": true,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-emerald-400 via-teal-500 to-cyan-600",
+      "accentColor": "#F59E0B",
+      "emoji": "🎴",
+      "description": "Play Yono Rummy online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Yono Rummy APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Yono Rummy",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Yono Rummy with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "game-rummy",
+      "name": "Game Rummy",
+      "subtitle": "Classic 13-Card Rummy",
+      "activePlayers": 6120,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-sky-400 via-blue-500 to-indigo-600",
+      "accentColor": "#F59E0B",
+      "emoji": "♠️",
+      "description": "Play Game Rummy online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Game Rummy APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Game Rummy",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Game Rummy with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "gold-rummy",
+      "name": "Gold Rummy",
+      "subtitle": "Gold Gala Rummy",
+      "activePlayers": 5340,
+      "hasTrophy": true,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-yellow-400 via-amber-500 to-orange-600",
+      "accentColor": "#F59E0B",
+      "emoji": "🏆",
+      "description": "Play Gold Rummy online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Gold Rummy APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Gold Rummy",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Gold Rummy with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "1win-game",
+      "name": "1Win game",
+      "subtitle": "Skill & Arcade Arena",
+      "activePlayers": 4890,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Arcade",
+      "gradient": "from-blue-500 via-indigo-600 to-violet-700",
+      "accentColor": "#F59E0B",
+      "emoji": "⚡",
+      "description": "Play 1Win game online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore 1Win game APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start 1Win game",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice 1Win game with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "spin-crush",
+      "name": "Spin Crush",
+      "subtitle": "Spin & Combo Challenge",
+      "activePlayers": 4210,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Arcade",
+      "gradient": "from-pink-500 via-fuchsia-500 to-purple-600",
+      "accentColor": "#F59E0B",
+      "emoji": "🌀",
+      "description": "Play Spin Crush online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Spin Crush APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Spin Crush",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Spin Crush with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "yono-slots",
+      "name": "Yono Slots",
+      "subtitle": "Themed Spin & Win",
+      "activePlayers": 3980,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Arcade",
+      "gradient": "from-rose-400 via-pink-500 to-rose-600",
+      "accentColor": "#F59E0B",
+      "emoji": "🎰",
+      "description": "Play Yono Slots online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Yono Slots APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Yono Slots",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Yono Slots with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "rummy-888",
+      "name": "Rummy 888",
+      "subtitle": "888 Rummy Tournaments",
+      "activePlayers": 3650,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-violet-500 via-purple-600 to-fuchsia-600",
+      "accentColor": "#F59E0B",
+      "emoji": "🎱",
+      "description": "Play Rummy 888 online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Rummy 888 APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Rummy 888",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Rummy 888 with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "rummy-91",
+      "name": "Rummy 91",
+      "subtitle": "Fast 91 Rummy",
+      "activePlayers": 3120,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-teal-400 via-cyan-500 to-blue-600",
+      "accentColor": "#F59E0B",
+      "emoji": "🎯",
+      "description": "Play Rummy 91 online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Rummy 91 APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Rummy 91",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Rummy 91 with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "yono-vip",
+      "name": "Yono VIP",
+      "subtitle": "VIP Skill Competitions",
+      "activePlayers": 2940,
+      "hasTrophy": true,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-amber-500 via-yellow-500 to-amber-600",
+      "accentColor": "#F59E0B",
+      "emoji": "👑",
+      "description": "Play Yono VIP online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Yono VIP APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Yono VIP",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Yono VIP with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "rummy-ludo",
+      "name": "Rummy Ludo",
+      "subtitle": "Rummy + Ludo Board",
+      "activePlayers": 2780,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Board",
+      "gradient": "from-green-500 via-emerald-600 to-teal-700",
+      "accentColor": "#F59E0B",
+      "emoji": "🎲",
+      "description": "Play Rummy Ludo online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Rummy Ludo APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Rummy Ludo",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Rummy Ludo with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "ind-rummy",
+      "name": "Ind Rummy",
+      "subtitle": "Indian Rummy Cash",
+      "activePlayers": 2510,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-orange-400 via-red-500 to-pink-600",
+      "accentColor": "#F59E0B",
+      "emoji": "🇮🇳",
+      "description": "Play Ind Rummy online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Ind Rummy APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Ind Rummy",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Ind Rummy with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "joy-rummy",
+      "name": "Joy Rummy",
+      "subtitle": "Joy Rummy Skill",
+      "activePlayers": 2340,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-sky-500 via-cyan-500 to-teal-500",
+      "accentColor": "#F59E0B",
+      "emoji": "✨",
+      "description": "Play Joy Rummy online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Joy Rummy APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Joy Rummy",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Joy Rummy with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "gogo-rummy",
+      "name": "GOGO Rummy",
+      "subtitle": "GOGO Rummy Club",
+      "activePlayers": 2190,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-indigo-500 via-purple-500 to-pink-500",
+      "accentColor": "#F59E0B",
+      "emoji": "🚀",
+      "description": "Play GOGO Rummy online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore GOGO Rummy APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start GOGO Rummy",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice GOGO Rummy with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "teen-patti-gold",
+      "name": "Teen Patti Gold",
+      "subtitle": "3-Card Gold Edition",
+      "activePlayers": 2050,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-yellow-500 via-amber-600 to-red-600",
+      "accentColor": "#F59E0B",
+      "emoji": "💎",
+      "description": "Play Teen Patti Gold online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Teen Patti Gold APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Teen Patti Gold",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Teen Patti Gold with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "club-inr",
+      "name": "Club INR",
+      "subtitle": "INR Cash Club",
+      "activePlayers": 1890,
+      "hasTrophy": false,
+      "hasBlitz": true,
+      "category": "Cards",
+      "gradient": "from-emerald-500 via-green-600 to-teal-700",
+      "accentColor": "#F59E0B",
+      "emoji": "₹",
+      "description": "Play Club INR online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Club INR APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Club INR",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Club INR with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "diwa-game",
+      "name": "Diwa Game",
+      "subtitle": "Diwa Skill & Cash Game",
+      "activePlayers": 1760,
+      "hasTrophy": true,
+      "hasBlitz": true,
+      "category": "Arcade",
+      "gradient": "from-orange-500 via-amber-500 to-yellow-500",
+      "accentColor": "#F59E0B",
+      "emoji": "🪔",
+      "description": "Play Diwa Game online on EazyEarning (eazyearning.com). Compete in fair skill-based matches, explore Diwa Game APK & rules, and win cash prizes with instant UPI & Bank payouts.",
+      "howToPlaySlides": [
+        {
+          "title": "Start Diwa Game",
+          "body": "Choose Practice (EazeCoins) or Cash competition tier."
+        },
+        {
+          "title": "Build Combinations",
+          "body": "Form valid sequences, sets, or high-score combos faster than your opponent."
+        },
+        {
+          "title": "Instant Payouts",
+          "body": "Win matches and withdraw your earnings via UPI, Paytm, or Bank Transfer."
+        }
+      ],
+      "strategyTips": [
+        "Practice Diwa Game with free EazeCoins before entering Cash Clash.",
+        "Always verify APK source, permissions, and play responsibly (18+)."
+      ],
+      "enabled": true
+    }
+  ],
+  "matches": [],
+  "transactions": [],
+  "withdrawals": [],
+  "kycSubmissions": [],
+  "settings": {
+    "siteName": "EazeGames",
+    "welcomeBonusMaxEur": 30,
+    "platformFeePercent": 16.6,
+    "maintenanceMode": false,
+    "announcementText": "Welcome to EazeGames",
+    "totalPrizesAwardedEur": 0,
+    "whatsappLink": "",
+    "telegramLink": "",
+    "referralCodes": [],
+    "customLinks": []
+  }
+}

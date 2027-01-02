@@ -62,6 +62,18 @@ export default function HomePage() {
   const [currentUserRank, setCurrentUserRank] = useState<LeaderRow | null>(null);
   const [showMoreRanks, setShowMoreRanks] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+  const [games, setGames] = useState(INITIAL_GAMES);
+
+  useEffect(() => {
+    fetch('/api/admin', { cache: 'no-store' })
+      .then((r) => r.json())
+      .then((d) => {
+        if (Array.isArray(d.games) && d.games.length > 0) {
+          setGames(d.games);
+        }
+      })
+      .catch(() => {});
+  }, []);
 
   useEffect(() => {
     const t = setInterval(() => {
@@ -137,7 +149,7 @@ export default function HomePage() {
           <span className="text-xs text-sky-200">{INITIAL_GAMES.length} Games Live</span>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
-          {INITIAL_GAMES.map((game) => (
+          {games.filter((g) => g.enabled).map((game) => (
             <Link
               key={game.slug}
               href={`/${game.slug}`}
@@ -395,7 +407,7 @@ export default function HomePage() {
       <section className="bg-[#1B4266] border border-white/10 rounded-2xl p-5 space-y-3 text-xs text-sky-200">
         <h2 className="text-sm font-extrabold text-white">Explore EazyEarning (eazyearning.com)</h2>
         <div className="flex flex-wrap gap-2">
-          {INITIAL_GAMES.map((g) => (
+          {games.filter((g) => g.enabled).map((g) => (
             <Link key={g.slug} href={`/${g.slug}`} className="bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-full">
               {g.name}
             </Link>

@@ -172,6 +172,26 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: true });
   }
 
+  if (action === 'editGame') {
+    const games = await readCmsJson<GameConfig[]>('games.json', INITIAL_GAMES);
+    const game = games.find((g) => g.slug === body.slug);
+    if (!game) {
+      return NextResponse.json({ error: 'App not found' }, { status: 404 });
+    }
+    if (body.name) game.name = String(body.name).trim();
+    if (body.category) game.category = body.category;
+    if (body.subtitle !== undefined) game.subtitle = String(body.subtitle);
+    await writeCmsJson('games.json', games);
+    return NextResponse.json({ ok: true });
+  }
+
+  if (action === 'deleteGame') {
+    const games = await readCmsJson<GameConfig[]>('games.json', INITIAL_GAMES);
+    const filtered = games.filter((g) => g.slug !== body.slug);
+    await writeCmsJson('games.json', filtered);
+    return NextResponse.json({ ok: true });
+  }
+
   if (action === 'updateSettings') {
     const current = await readCmsJson<PlatformSettings>('settings.json', db.settings);
     const updated = { ...current, ...(body.settings || {}) };
