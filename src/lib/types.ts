@@ -113,11 +113,35 @@ export interface KycSubmission {
   createdAt: string;
 }
 
+export interface ReferralCodeItem {
+  code: string;
+  label: string;
+  bonusEur: number;
+}
+
+export interface CustomLinkItem {
+  label: string;
+  url: string;
+}
+
 export interface PlatformSettings {
   siteName: string;
   welcomeBonusMaxEur: number;
   platformFeePercent: number;
   maintenanceMode: boolean;
+  whatsappLink?: string;
+  telegramLink?: string;
+  referralCodes?: ReferralCodeItem[];
+  customLinks?: CustomLinkItem[];
+  defaultAuthor?: string;
+  postsPerPage?: number;
+  blogMetaDescription?: string;
+  responsibleGamingNotice?: string;
+  enableToc?: boolean;
+  enableFaqJsonLd?: boolean;
+  allowBlogIndexing?: boolean;
+  blogCategories?: Array<{ name: string; slug: string; description?: string }>;
+  blogTags?: string[];
   announcementText: string;
   totalPrizesAwardedEur: number;
 }

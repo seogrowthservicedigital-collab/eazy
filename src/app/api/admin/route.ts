@@ -1,8 +1,46 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { readDb, writeDb } from '@/lib/db';
+import { getSupabaseAdmin } from '@/lib/supabase';
+import { INITIAL_GAMES } from '@/lib/games-data';
+import { GameConfig, PlatformSettings } from '@/lib/types';
+
+const CMS_BUCKET = 'cms-data';
+
+async function ensureCmsBucket() {
+  const supabase = getSupabaseAdmin();
+  await supabase.storage.createBucket(CMS_BUCKET, { public: false }).catch(() => {});
+}
+
+async function readCmsJson<T>(fileName: string, fallback: T): Promise<T> {
+  try {
+    await ensureCmsBucket();
+    const supabase = getSupabaseAdmin();
+    const { data, error } = await supabase.storage.from(CMS_BUCKET).download(fileName);
+    if (error || !data) return fallback;
+    return JSON.parse(await data.text()) as T;
+  } catch {
+    return fallback;
+  }
+}
+
+async function writeCmsJson<T>(fileName: string, value: T): Promise<void> {
+  await ensureCmsBucket();
+  const supabase = getSupabaseAdmin();
+  const { error } = await supabase.storage
+    .from(CMS_BUCKET)
+    .upload(fileName, JSON.stringify(value), {
+      contentType: 'application/json',
+      upsert: true,
+    });
+  if (error) {
+    throw new Error(error.message);
+  }
+}
 
 export async function GET() {
   const db = readDb();
+  const games = await readCmsJson<GameConfig[]>('games.json', INITIAL_GAMES);
+  const settings = await readCmsJson<PlatformSettings>('settings.json', db.settings);
   const totalUsers = db.users.length;
   const totalCashBalance = db.users.reduce((acc, u) => acc + u.cashBalance, 0);
   const pendingWithdrawals = db.withdrawals.filter((w) => w.status === 'pending').length;
@@ -15,15 +53,15 @@ export async function GET() {
       totalCashBalance: Number(totalCashBalance.toFixed(2)),
       pendingWithdrawals,
       pendingKyc,
-      totalPrizesAwardedEur: db.settings.totalPrizesAwardedEur,
+      totalPrizesAwardedEur: settings.totalPrizesAwardedEur,
     },
     users: db.users,
-    games: db.games,
+    games,
     matches: db.matches.slice(0, 50),
     transactions: db.transactions.slice(0, 50),
     withdrawals: db.withdrawals,
     kycSubmissions: db.kycSubmissions,
-    settings: db.settings,
+    settings,
   });
 }
 
@@ -96,22 +134,24 @@ export async function POST(req: NextRequest) {
   }
 
   if (action === 'toggleGame') {
-    const game = db.games.find((g) => g.slug === body.slug);
+    const games = await readCmsJson<GameConfig[]>('games.json', INITIAL_GAMES);
+    const game = games.find((g) => g.slug === body.slug);
     if (game) {
       game.enabled = !game.enabled;
-      writeDb(db);
+      await writeCmsJson('games.json', games);
     }
     return NextResponse.json({ ok: true });
   }
 
   if (action === 'addGame') {
+    const games = await readCmsJson<GameConfig[]>('games.json', INITIAL_GAMES);
     const slug = String(body.slug || '')
       .toLowerCase()
       .replace(/[^a-z0-9-]/g, '-');
-    if (!slug || db.games.some((g) => g.slug === slug)) {
+    if (!slug || games.some((g) => g.slug === slug)) {
       return NextResponse.json({ error: 'Invalid or duplicate slug' }, { status: 400 });
     }
-    db.games.unshift({
+    games.unshift({
       slug,
       name: String(body.name || slug),
       subtitle: String(body.subtitle || 'Skill Game'),
@@ -128,14 +168,15 @@ export async function POST(req: NextRequest) {
       strategyTips: ['Practice with EazeCoins first.'],
       enabled: true,
     });
-    writeDb(db);
+    await writeCmsJson('games.json', games);
     return NextResponse.json({ ok: true });
   }
 
   if (action === 'updateSettings') {
-    db.settings = { ...db.settings, ...body.settings };
-    writeDb(db);
-    return NextResponse.json({ ok: true, settings: db.settings });
+    const current = await readCmsJson<PlatformSettings>('settings.json', db.settings);
+    const updated = { ...current, ...(body.settings || {}) };
+    await writeCmsJson('settings.json', updated);
+    return NextResponse.json({ ok: true });
   }
 
   return NextResponse.json({ error: 'Unknown admin action' }, { status: 400 });
